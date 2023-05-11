@@ -1,5 +1,3 @@
-# Quickstart
-
 For a better setup, check out the [Example Workflow](#example-workflow) section. For a quick and dirty run, copy and paste the following commands in order to get into a working image &rarr;
 
 ```bash
