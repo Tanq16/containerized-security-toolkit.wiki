@@ -16,3 +16,7 @@ It has the [cli-productivity-suite](https://github.com/tanq16/cli-productivity-s
 The rest of the wiki goes over using the pre-built images, building it with modifications, conventions considered when creating the Dockerfiles, and different ways it can be used.
 
 I recommend starting at [Quickstart](https://github.com/Tanq16/containerized-security-toolkit/wiki/Quickstart), which essentially holds the same information as the project readme. After that, take a look at an [Example Workflow](https://github.com/Tanq16/containerized-security-toolkit/wiki/Example-Workflow). To get a list of tools that are available in the docker image, refer to [Tools List](https://github.com/Tanq16/containerized-security-toolkit/wiki/Tools-List).
+
+---
+
+***Read Next*** &rarr; [Quickstart](https://github.com/Tanq16/containerized-security-toolkit/wiki/Quickstart)
