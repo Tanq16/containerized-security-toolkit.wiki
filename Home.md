@@ -19,4 +19,4 @@ I recommend starting at [Quickstart](https://github.com/Tanq16/containerized-sec
 
 ---
 
-***Read Next*** &rarr; [Quickstart](https://github.com/Tanq16/containerized-security-toolkit/wiki/Quickstart)
+***Read Next &rarr; [Quickstart](https://github.com/Tanq16/containerized-security-toolkit/wiki/Quickstart)***
