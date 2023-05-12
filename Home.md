@@ -4,7 +4,7 @@ This project contains several Dockerfiles for ARM (Apple Silicon) and x86_64 var
 - **Minimal Security Image** &rarr; The minimal folder contains a security image with most tools and a lower image size
 - **Threat Hunt Image** &rarr; An image that contains tools and for threat hunting
 
-The images are built via GitHub Actions and pushed to Docker Hub for both x86-64 and ARM ((built using [Buildx](https://docs.docker.com/buildx/working-with-buildx/))) architectures.
+The images are built via GitHub Actions and pushed to Docker Hub for both x86-64 and ARM (built using [Buildx](https://docs.docker.com/buildx/working-with-buildx/)) architectures.
 
 The image is called `sec_docker` and multiple versions of it are uploaded as different tags, such as &rarr;
 
