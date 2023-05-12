@@ -8,8 +8,11 @@ The images are built via GitHub Actions and pushed to Docker Hub for both x86-64
 
 The image is called `sec_docker` and multiple versions of it are uploaded as different tags, such as &rarr;
 
-- `tanq16/sec_docker:main` for x86_64 security image
-- `tanq16/sec_docker:main_apple` for ARM security image
+| | x86\_64 Image | ARM Image |
+| --- | --- | --- |
+| Security | `main` | `main_apple` |
+| Security Minimal | `minimal` | `minimal_apple` |
+| Threat Hunt | `thmain` | `thmain_apple` |
 
 It has the [cli-productivity-suite](https://github.com/tanq16/cli-productivity-suite) preinstalled within the image. Executables, primarily Go-lang executables, are built and copied over from another image which is built once a month at the [tool_builder](https://github.com/tanq16/dockers_tool_builder).
 
