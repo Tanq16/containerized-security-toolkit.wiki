@@ -12,9 +12,7 @@ The image is called `sec_docker` and multiple versions of it are uploaded as dif
 | Security | `main` | `main_apple` |
 | Threat Hunt | `thmain` | `thmain_apple` |
 
-It has the [cli-productivity-suite](https://github.com/tanq16/cli-productivity-suite) preinstalled within the image. Executables, primarily Go-lang executables, are built and copied over from another image which is built once a month at the [tool_builder](https://github.com/tanq16/dockers_tool_builder).
-
-The rest of the wiki goes over using the pre-built images, building it with modifications, conventions considered when creating the Dockerfiles, and different ways it can be used.
+It has the [cli-productivity-suite](https://github.com/tanq16/cli-productivity-suite) preinstalled within the image. The rest of the wiki goes over using the pre-built images, building it with modifications, conventions considered when creating the Dockerfiles, and different ways it can be used.
 
 I recommend starting at [Quickstart](https://github.com/Tanq16/containerized-security-toolkit/wiki/1.-Quickstart), which essentially holds the same information as the project readme. After that, take a look at an [Example Workflow](https://github.com/Tanq16/containerized-security-toolkit/wiki/2.-Example-Workflow). To get a list of tools that are available in the docker image, refer to [Tools List](https://github.com/Tanq16/containerized-security-toolkit/wiki/Tools-List).
 
